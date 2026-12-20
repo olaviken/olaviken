@@ -15,7 +15,7 @@ Kontakt: LinkedIn: [Ola Viken](https://www.linkedin.com/in/ola-viken/)
 
 ### 💻 Systemutvikling & Verktøy
 
-* [URLHelsesjekker](https://github.com/olaviken/URLhelsesjekker) – Kommandolinjeverktøy i Rust som sjekker mange nettadresser samtidig og rapporterer status, svartid og omdirigeringer som JSON.
+* [URLHelsesjekker](https://github.com/olaviken/URLhelsesjekker) – Kommandolinjeverktøy i Rust som sjekker mange nettadresser samtidig og rapporterer status, svartid og omdirigeringer som JSON. Bygget med AI-assistanse.
 * [Webcrawler & Translator](https://github.com/olaviken/WebCrawlerAndTranslator) – Automatisert oversettelse av nettsider bygd i C#.
 * [Timeplanlegging](https://github.com/olaviken/Timeplanlegging) – Prototype for ressursplanlegging i utdanningssektoren (Blazor .NET).
 * [Areal og Utstyr](https://github.com/olaviken/ArealOgUtstyr) – Inventarsystem med C# og MySQL-database.
