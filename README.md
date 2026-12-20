@@ -6,6 +6,7 @@ Jeg kombinerer en bachelor i informatikk fra NTNU med over 8 års erfaring som r
 
 Fokus: Problemløsing, integrasjoner, og praktisk bruk av AI (Azure AI-sertifisert).
 Kontakt: LinkedIn: [Ola Viken](https://www.linkedin.com/in/ola-viken/)
+
 🛠 Utvalgte Prosjekter
 🤖 AI & Maskinlæring
 
