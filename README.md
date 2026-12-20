@@ -1,4 +1,4 @@
-la Viken | Fullstack-utvikler med økonomierfaring
+# Ola Viken | Fullstack-utvikler med økonomierfaring
 Jeg kombinerer en bachelor i informatikk fra NTNU med over 8 års erfaring som regnskapsfører for å bygge tekniske løsninger som løser reelle forretningsbehov. Min spesialitet er å bygge bro mellom kompleks finanslogikk og moderne programvare.
 
 * Tech-stack: Hovedsakelig .NET/C#, men også erfaren i Python, HTML, CSS, Javascript, Java og SQL.
@@ -7,13 +7,13 @@ Jeg kombinerer en bachelor i informatikk fra NTNU med over 8 års erfaring som r
 Fokus: Problemløsing, integrasjoner, og praktisk bruk av AI (Azure AI-sertifisert).
 Kontakt: LinkedIn: [Ola Viken](https://www.linkedin.com/in/ola-viken/)
 
-🛠 Utvalgte Prosjekter
-🤖 AI & Maskinlæring
+## 🛠 Utvalgte Prosjekter
+### 🤖 AI & Maskinlæring
 
 * [Artemis Khronos](https://github.com/olaviken/ArtemisKhronos) – AI-generert kunst basert på historiske hendelser via OpenAI API.
 * [Birdrecognizer](https://github.com/olaviken/Birdrecognizer) – Bildegjenkjenning av fuglearter utviklet med ML.NET.
 
-💻 Systemutvikling & Verktøy
+### 💻 Systemutvikling & Verktøy
 
 * [Helsesjekker](https://github.com/olaviken/helsesjekker) – Kommandolinjeverktøy i Rust som sjekker mange nettadresser samtidig og rapporterer status, svartid og omdirigeringer som JSON.
 * [Webcrawler & Translator](https://github.com/olaviken/WebCrawlerAndTranslator) – Automatisert oversettelse av nettsider bygd i C#.
